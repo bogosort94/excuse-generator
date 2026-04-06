@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>借口生成器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>借口生成器</h1>
+    <p class="subtitle">总有那么一刻，你需要一个完美的借口</p>
+  </header>
+
+  <main>
+    <section class="selector">
+      <div class="selector-row">
+        <span class="selector-label">场景</span>
+        <div class="btn-group" data-group="scene">
+          <button class="option-btn" data-value="迟到">迟到</button>
+          <button class="option-btn" data-value="拒绝">拒绝</button>
+          <button class="option-btn" data-value="逃避">逃避</button>
+          <button class="option-btn" data-value="拖延">拖延</button>
+          <button class="option-btn" data-value="搞砸">搞砸</button>
+        </div>
+      </div>
+
+      <div class="selector-row">
+        <span class="selector-label">对象</span>
+        <div class="btn-group" data-group="target">
+          <button class="option-btn" data-value="老板">老板</button>
+          <button class="option-btn" data-value="朋友">朋友</button>
+          <button class="option-btn" data-value="家人">家人</button>
+          <button class="option-btn" data-value="伴侣">伴侣</button>
+        </div>
+      </div>
+
+      <div class="selector-row">
+        <span class="selector-label">语气</span>
+        <div class="btn-group" data-group="tone">
+          <button class="option-btn" data-value="正经">正经</button>
+          <button class="option-btn" data-value="可怜">可怜</button>
+          <button class="option-btn" data-value="幽默">幽默</button>
+        </div>
+      </div>
+    </section>
+
+    <button id="generate-btn" class="generate-btn" disabled>生成借口</button>
+
+    <section id="result" class="result hidden">
+      <p id="excuse-text" class="excuse-text"></p>
+      <div class="result-actions">
+        <button id="next-btn" class="action-btn">换一条</button>
+        <button id="copy-btn" class="action-btn">复制</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>选好场景、对象和语气，一键生成你的专属借口</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
